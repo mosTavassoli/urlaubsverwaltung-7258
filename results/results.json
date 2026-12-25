@@ -1,0 +1,1314 @@
+{
+  "image": "urlaubsverwaltung/urlaubsverwaltung:6.30.0",
+  "date": "2026-12-25T13:55:51.958Z",
+  "year": 2027,
+  "periods": [
+    [
+      "1.2.2027",
+      "9.2.2027"
+    ],
+    [
+      "15.2.2027",
+      "23.2.2027"
+    ]
+  ],
+  "arms": [
+    {
+      "name": "two browsers, clicked together",
+      "delay": 0,
+      "trials": 50,
+      "bothAccepted": 50,
+      "oneRefused": 0,
+      "unexpected": 0,
+      "rows": [
+        {
+          "gapMs": -3.1,
+          "a": "accepted",
+          "b": "accepted",
+          "saved": 2
+        },
+        {
+          "gapMs": 2.1,
+          "a": "accepted",
+          "b": "accepted",
+          "saved": 2
+        },
+        {
+          "gapMs": 20.9,
+          "a": "accepted",
+          "b": "accepted",
+          "saved": 2
+        },
+        {
+          "gapMs": 62.6,
+          "a": "accepted",
+          "b": "accepted",
+          "saved": 2
+        },
+        {
+          "gapMs": 4.8,
+          "a": "accepted",
+          "b": "accepted",
+          "saved": 2
+        },
+        {
+          "gapMs": -2.4,
+          "a": "accepted",
+          "b": "accepted",
+          "saved": 2
+        },
+        {
+          "gapMs": -2.3,
+          "a": "accepted",
+          "b": "accepted",
+          "saved": 2
+        },
+        {
+          "gapMs": -4,
+          "a": "accepted",
+          "b": "accepted",
+          "saved": 2
+        },
+        {
+          "gapMs": -6.4,
+          "a": "accepted",
+          "b": "accepted",
+          "saved": 2
+        },
+        {
+          "gapMs": -26.1,
+          "a": "accepted",
+          "b": "accepted",
+          "saved": 2
+        },
+        {
+          "gapMs": -4.2,
+          "a": "accepted",
+          "b": "accepted",
+          "saved": 2
+        },
+        {
+          "gapMs": -7.5,
+          "a": "accepted",
+          "b": "accepted",
+          "saved": 2
+        },
+        {
+          "gapMs": -11.6,
+          "a": "accepted",
+          "b": "accepted",
+          "saved": 2
+        },
+        {
+          "gapMs": 22.9,
+          "a": "accepted",
+          "b": "accepted",
+          "saved": 2
+        },
+        {
+          "gapMs": 5.3,
+          "a": "accepted",
+          "b": "accepted",
+          "saved": 2
+        },
+        {
+          "gapMs": 11.6,
+          "a": "accepted",
+          "b": "accepted",
+          "saved": 2
+        },
+        {
+          "gapMs": -9.8,
+          "a": "accepted",
+          "b": "accepted",
+          "saved": 2
+        },
+        {
+          "gapMs": 3.3,
+          "a": "accepted",
+          "b": "accepted",
+          "saved": 2
+        },
+        {
+          "gapMs": 2.9,
+          "a": "accepted",
+          "b": "accepted",
+          "saved": 2
+        },
+        {
+          "gapMs": -2.8,
+          "a": "accepted",
+          "b": "accepted",
+          "saved": 2
+        },
+        {
+          "gapMs": 13.4,
+          "a": "accepted",
+          "b": "accepted",
+          "saved": 2
+        },
+        {
+          "gapMs": 4.1,
+          "a": "accepted",
+          "b": "accepted",
+          "saved": 2
+        },
+        {
+          "gapMs": 3.4,
+          "a": "accepted",
+          "b": "accepted",
+          "saved": 2
+        },
+        {
+          "gapMs": -33.1,
+          "a": "accepted",
+          "b": "accepted",
+          "saved": 2
+        },
+        {
+          "gapMs": 2.1,
+          "a": "accepted",
+          "b": "accepted",
+          "saved": 2
+        },
+        {
+          "gapMs": 3.5,
+          "a": "accepted",
+          "b": "accepted",
+          "saved": 2
+        },
+        {
+          "gapMs": -4.7,
+          "a": "accepted",
+          "b": "accepted",
+          "saved": 2
+        },
+        {
+          "gapMs": 14.1,
+          "a": "accepted",
+          "b": "accepted",
+          "saved": 2
+        },
+        {
+          "gapMs": -3.3,
+          "a": "accepted",
+          "b": "accepted",
+          "saved": 2
+        },
+        {
+          "gapMs": 4.7,
+          "a": "accepted",
+          "b": "accepted",
+          "saved": 2
+        },
+        {
+          "gapMs": -1.5,
+          "a": "accepted",
+          "b": "accepted",
+          "saved": 2
+        },
+        {
+          "gapMs": -12.8,
+          "a": "accepted",
+          "b": "accepted",
+          "saved": 2
+        },
+        {
+          "gapMs": -27.7,
+          "a": "accepted",
+          "b": "accepted",
+          "saved": 2
+        },
+        {
+          "gapMs": 25.7,
+          "a": "accepted",
+          "b": "accepted",
+          "saved": 2
+        },
+        {
+          "gapMs": 2.8,
+          "a": "accepted",
+          "b": "accepted",
+          "saved": 2
+        },
+        {
+          "gapMs": 2.4,
+          "a": "accepted",
+          "b": "accepted",
+          "saved": 2
+        },
+        {
+          "gapMs": 2.8,
+          "a": "accepted",
+          "b": "accepted",
+          "saved": 2
+        },
+        {
+          "gapMs": 5.7,
+          "a": "accepted",
+          "b": "accepted",
+          "saved": 2
+        },
+        {
+          "gapMs": 31.4,
+          "a": "accepted",
+          "b": "accepted",
+          "saved": 2
+        },
+        {
+          "gapMs": 3.2,
+          "a": "accepted",
+          "b": "accepted",
+          "saved": 2
+        },
+        {
+          "gapMs": -11.5,
+          "a": "accepted",
+          "b": "accepted",
+          "saved": 2
+        },
+        {
+          "gapMs": 2.9,
+          "a": "accepted",
+          "b": "accepted",
+          "saved": 2
+        },
+        {
+          "gapMs": 13.8,
+          "a": "accepted",
+          "b": "accepted",
+          "saved": 2
+        },
+        {
+          "gapMs": -1.3,
+          "a": "accepted",
+          "b": "accepted",
+          "saved": 2
+        },
+        {
+          "gapMs": 7.6,
+          "a": "accepted",
+          "b": "accepted",
+          "saved": 2
+        },
+        {
+          "gapMs": 50.3,
+          "a": "accepted",
+          "b": "accepted",
+          "saved": 2
+        },
+        {
+          "gapMs": -3.3,
+          "a": "accepted",
+          "b": "accepted",
+          "saved": 2
+        },
+        {
+          "gapMs": 2.5,
+          "a": "accepted",
+          "b": "accepted",
+          "saved": 2
+        },
+        {
+          "gapMs": -3.2,
+          "a": "accepted",
+          "b": "accepted",
+          "saved": 2
+        },
+        {
+          "gapMs": 3.5,
+          "a": "accepted",
+          "b": "accepted",
+          "saved": 2
+        }
+      ]
+    },
+    {
+      "name": "two tabs of one browser, clicked together",
+      "delay": 0,
+      "trials": 50,
+      "bothAccepted": 46,
+      "oneRefused": 4,
+      "unexpected": 0,
+      "rows": [
+        {
+          "gapMs": 2.4,
+          "a": "accepted",
+          "b": "accepted",
+          "saved": 2
+        },
+        {
+          "gapMs": 76.2,
+          "a": "accepted",
+          "b": "refused: There aren't enough vacation days available to book this vacation.",
+          "saved": 1
+        },
+        {
+          "gapMs": 2.3,
+          "a": "accepted",
+          "b": "accepted",
+          "saved": 2
+        },
+        {
+          "gapMs": -4.6,
+          "a": "accepted",
+          "b": "accepted",
+          "saved": 2
+        },
+        {
+          "gapMs": -2.8,
+          "a": "accepted",
+          "b": "accepted",
+          "saved": 2
+        },
+        {
+          "gapMs": 2.4,
+          "a": "accepted",
+          "b": "accepted",
+          "saved": 2
+        },
+        {
+          "gapMs": -2.9,
+          "a": "accepted",
+          "b": "accepted",
+          "saved": 2
+        },
+        {
+          "gapMs": -4,
+          "a": "accepted",
+          "b": "accepted",
+          "saved": 2
+        },
+        {
+          "gapMs": 28.7,
+          "a": "accepted",
+          "b": "refused: There aren't enough vacation days available to book this vacation.",
+          "saved": 1
+        },
+        {
+          "gapMs": 14.2,
+          "a": "accepted",
+          "b": "accepted",
+          "saved": 2
+        },
+        {
+          "gapMs": 24.6,
+          "a": "accepted",
+          "b": "refused: There aren't enough vacation days available to book this vacation.",
+          "saved": 1
+        },
+        {
+          "gapMs": 3.3,
+          "a": "accepted",
+          "b": "accepted",
+          "saved": 2
+        },
+        {
+          "gapMs": -5.3,
+          "a": "accepted",
+          "b": "accepted",
+          "saved": 2
+        },
+        {
+          "gapMs": -2.9,
+          "a": "accepted",
+          "b": "accepted",
+          "saved": 2
+        },
+        {
+          "gapMs": 2.3,
+          "a": "accepted",
+          "b": "accepted",
+          "saved": 2
+        },
+        {
+          "gapMs": 2.4,
+          "a": "accepted",
+          "b": "accepted",
+          "saved": 2
+        },
+        {
+          "gapMs": 14.7,
+          "a": "accepted",
+          "b": "accepted",
+          "saved": 2
+        },
+        {
+          "gapMs": -3.1,
+          "a": "accepted",
+          "b": "accepted",
+          "saved": 2
+        },
+        {
+          "gapMs": 17,
+          "a": "accepted",
+          "b": "accepted",
+          "saved": 2
+        },
+        {
+          "gapMs": 2.2,
+          "a": "accepted",
+          "b": "accepted",
+          "saved": 2
+        },
+        {
+          "gapMs": 3.6,
+          "a": "accepted",
+          "b": "accepted",
+          "saved": 2
+        },
+        {
+          "gapMs": 15,
+          "a": "accepted",
+          "b": "accepted",
+          "saved": 2
+        },
+        {
+          "gapMs": 13.9,
+          "a": "accepted",
+          "b": "accepted",
+          "saved": 2
+        },
+        {
+          "gapMs": 2.5,
+          "a": "accepted",
+          "b": "accepted",
+          "saved": 2
+        },
+        {
+          "gapMs": -2.5,
+          "a": "accepted",
+          "b": "accepted",
+          "saved": 2
+        },
+        {
+          "gapMs": 4.7,
+          "a": "accepted",
+          "b": "accepted",
+          "saved": 2
+        },
+        {
+          "gapMs": -8.5,
+          "a": "accepted",
+          "b": "accepted",
+          "saved": 2
+        },
+        {
+          "gapMs": -31.7,
+          "a": "accepted",
+          "b": "accepted",
+          "saved": 2
+        },
+        {
+          "gapMs": 3,
+          "a": "accepted",
+          "b": "accepted",
+          "saved": 2
+        },
+        {
+          "gapMs": 9.1,
+          "a": "accepted",
+          "b": "accepted",
+          "saved": 2
+        },
+        {
+          "gapMs": 19.8,
+          "a": "accepted",
+          "b": "accepted",
+          "saved": 2
+        },
+        {
+          "gapMs": 25.3,
+          "a": "accepted",
+          "b": "refused: There aren't enough vacation days available to book this vacation.",
+          "saved": 1
+        },
+        {
+          "gapMs": 5.4,
+          "a": "accepted",
+          "b": "accepted",
+          "saved": 2
+        },
+        {
+          "gapMs": 8.9,
+          "a": "accepted",
+          "b": "accepted",
+          "saved": 2
+        },
+        {
+          "gapMs": 3,
+          "a": "accepted",
+          "b": "accepted",
+          "saved": 2
+        },
+        {
+          "gapMs": -2.9,
+          "a": "accepted",
+          "b": "accepted",
+          "saved": 2
+        },
+        {
+          "gapMs": 1.3,
+          "a": "accepted",
+          "b": "accepted",
+          "saved": 2
+        },
+        {
+          "gapMs": 4.2,
+          "a": "accepted",
+          "b": "accepted",
+          "saved": 2
+        },
+        {
+          "gapMs": 10.5,
+          "a": "accepted",
+          "b": "accepted",
+          "saved": 2
+        },
+        {
+          "gapMs": 3.5,
+          "a": "accepted",
+          "b": "accepted",
+          "saved": 2
+        },
+        {
+          "gapMs": -2.4,
+          "a": "accepted",
+          "b": "accepted",
+          "saved": 2
+        },
+        {
+          "gapMs": 13.4,
+          "a": "accepted",
+          "b": "accepted",
+          "saved": 2
+        },
+        {
+          "gapMs": 14.2,
+          "a": "accepted",
+          "b": "accepted",
+          "saved": 2
+        },
+        {
+          "gapMs": 10.8,
+          "a": "accepted",
+          "b": "accepted",
+          "saved": 2
+        },
+        {
+          "gapMs": 3,
+          "a": "accepted",
+          "b": "accepted",
+          "saved": 2
+        },
+        {
+          "gapMs": 9.6,
+          "a": "accepted",
+          "b": "accepted",
+          "saved": 2
+        },
+        {
+          "gapMs": -0.8,
+          "a": "accepted",
+          "b": "accepted",
+          "saved": 2
+        },
+        {
+          "gapMs": 10.4,
+          "a": "accepted",
+          "b": "accepted",
+          "saved": 2
+        },
+        {
+          "gapMs": -1.7,
+          "a": "accepted",
+          "b": "accepted",
+          "saved": 2
+        },
+        {
+          "gapMs": -2.4,
+          "a": "accepted",
+          "b": "accepted",
+          "saved": 2
+        }
+      ]
+    },
+    {
+      "name": "two browsers, second click 10 ms later",
+      "delay": 10,
+      "trials": 20,
+      "bothAccepted": 10,
+      "oneRefused": 10,
+      "unexpected": 0,
+      "rows": [
+        {
+          "gapMs": 47.2,
+          "a": "accepted",
+          "b": "refused: There aren't enough vacation days available to book this vacation.",
+          "saved": 1
+        },
+        {
+          "gapMs": 24.3,
+          "a": "accepted",
+          "b": "refused: There aren't enough vacation days available to book this vacation.",
+          "saved": 1
+        },
+        {
+          "gapMs": -3.9,
+          "a": "accepted",
+          "b": "accepted",
+          "saved": 2
+        },
+        {
+          "gapMs": 20,
+          "a": "accepted",
+          "b": "refused: There aren't enough vacation days available to book this vacation.",
+          "saved": 1
+        },
+        {
+          "gapMs": 2.9,
+          "a": "accepted",
+          "b": "accepted",
+          "saved": 2
+        },
+        {
+          "gapMs": 57.2,
+          "a": "accepted",
+          "b": "refused: There aren't enough vacation days available to book this vacation.",
+          "saved": 1
+        },
+        {
+          "gapMs": 23.2,
+          "a": "accepted",
+          "b": "refused: There aren't enough vacation days available to book this vacation.",
+          "saved": 1
+        },
+        {
+          "gapMs": 13.9,
+          "a": "accepted",
+          "b": "accepted",
+          "saved": 2
+        },
+        {
+          "gapMs": 22.3,
+          "a": "accepted",
+          "b": "accepted",
+          "saved": 2
+        },
+        {
+          "gapMs": 21.3,
+          "a": "accepted",
+          "b": "accepted",
+          "saved": 2
+        },
+        {
+          "gapMs": 25.1,
+          "a": "accepted",
+          "b": "refused: There aren't enough vacation days available to book this vacation.",
+          "saved": 1
+        },
+        {
+          "gapMs": 2.5,
+          "a": "accepted",
+          "b": "accepted",
+          "saved": 2
+        },
+        {
+          "gapMs": 2.4,
+          "a": "accepted",
+          "b": "accepted",
+          "saved": 2
+        },
+        {
+          "gapMs": 45.6,
+          "a": "accepted",
+          "b": "refused: There aren't enough vacation days available to book this vacation.",
+          "saved": 1
+        },
+        {
+          "gapMs": 17.8,
+          "a": "accepted",
+          "b": "refused: There aren't enough vacation days available to book this vacation.",
+          "saved": 1
+        },
+        {
+          "gapMs": 22.8,
+          "a": "accepted",
+          "b": "refused: There aren't enough vacation days available to book this vacation.",
+          "saved": 1
+        },
+        {
+          "gapMs": 9.1,
+          "a": "accepted",
+          "b": "accepted",
+          "saved": 2
+        },
+        {
+          "gapMs": -5.6,
+          "a": "accepted",
+          "b": "accepted",
+          "saved": 2
+        },
+        {
+          "gapMs": 24.3,
+          "a": "accepted",
+          "b": "refused: There aren't enough vacation days available to book this vacation.",
+          "saved": 1
+        },
+        {
+          "gapMs": 24.7,
+          "a": "accepted",
+          "b": "accepted",
+          "saved": 2
+        }
+      ]
+    },
+    {
+      "name": "two browsers, second click 20 ms later",
+      "delay": 20,
+      "trials": 20,
+      "bothAccepted": 5,
+      "oneRefused": 15,
+      "unexpected": 0,
+      "rows": [
+        {
+          "gapMs": 20,
+          "a": "accepted",
+          "b": "refused: There aren't enough vacation days available to book this vacation.",
+          "saved": 1
+        },
+        {
+          "gapMs": 24.9,
+          "a": "accepted",
+          "b": "refused: There aren't enough vacation days available to book this vacation.",
+          "saved": 1
+        },
+        {
+          "gapMs": 22.5,
+          "a": "accepted",
+          "b": "refused: There aren't enough vacation days available to book this vacation.",
+          "saved": 1
+        },
+        {
+          "gapMs": 21.6,
+          "a": "accepted",
+          "b": "accepted",
+          "saved": 2
+        },
+        {
+          "gapMs": 24.3,
+          "a": "accepted",
+          "b": "refused: There aren't enough vacation days available to book this vacation.",
+          "saved": 1
+        },
+        {
+          "gapMs": 20.9,
+          "a": "accepted",
+          "b": "refused: There aren't enough vacation days available to book this vacation.",
+          "saved": 1
+        },
+        {
+          "gapMs": 34.4,
+          "a": "accepted",
+          "b": "refused: There aren't enough vacation days available to book this vacation.",
+          "saved": 1
+        },
+        {
+          "gapMs": 36.8,
+          "a": "accepted",
+          "b": "refused: There aren't enough vacation days available to book this vacation.",
+          "saved": 1
+        },
+        {
+          "gapMs": 22.5,
+          "a": "accepted",
+          "b": "accepted",
+          "saved": 2
+        },
+        {
+          "gapMs": 26.2,
+          "a": "accepted",
+          "b": "accepted",
+          "saved": 2
+        },
+        {
+          "gapMs": 33,
+          "a": "accepted",
+          "b": "refused: There aren't enough vacation days available to book this vacation.",
+          "saved": 1
+        },
+        {
+          "gapMs": 34.9,
+          "a": "accepted",
+          "b": "refused: There aren't enough vacation days available to book this vacation.",
+          "saved": 1
+        },
+        {
+          "gapMs": 25.6,
+          "a": "accepted",
+          "b": "refused: There aren't enough vacation days available to book this vacation.",
+          "saved": 1
+        },
+        {
+          "gapMs": 26.8,
+          "a": "accepted",
+          "b": "refused: There aren't enough vacation days available to book this vacation.",
+          "saved": 1
+        },
+        {
+          "gapMs": -3.7,
+          "a": "accepted",
+          "b": "accepted",
+          "saved": 2
+        },
+        {
+          "gapMs": 24.3,
+          "a": "accepted",
+          "b": "refused: There aren't enough vacation days available to book this vacation.",
+          "saved": 1
+        },
+        {
+          "gapMs": 27.2,
+          "a": "accepted",
+          "b": "refused: There aren't enough vacation days available to book this vacation.",
+          "saved": 1
+        },
+        {
+          "gapMs": 60.2,
+          "a": "accepted",
+          "b": "refused: There aren't enough vacation days available to book this vacation.",
+          "saved": 1
+        },
+        {
+          "gapMs": 19.6,
+          "a": "accepted",
+          "b": "refused: There aren't enough vacation days available to book this vacation.",
+          "saved": 1
+        },
+        {
+          "gapMs": 17.4,
+          "a": "accepted",
+          "b": "accepted",
+          "saved": 2
+        }
+      ]
+    },
+    {
+      "name": "two browsers, second click 50 ms later",
+      "delay": 50,
+      "trials": 20,
+      "bothAccepted": 3,
+      "oneRefused": 17,
+      "unexpected": 0,
+      "rows": [
+        {
+          "gapMs": 58.6,
+          "a": "accepted",
+          "b": "refused: There aren't enough vacation days available to book this vacation.",
+          "saved": 1
+        },
+        {
+          "gapMs": 22.3,
+          "a": "accepted",
+          "b": "refused: There aren't enough vacation days available to book this vacation.",
+          "saved": 1
+        },
+        {
+          "gapMs": 50.9,
+          "a": "accepted",
+          "b": "refused: There aren't enough vacation days available to book this vacation.",
+          "saved": 1
+        },
+        {
+          "gapMs": 119.7,
+          "a": "accepted",
+          "b": "refused: There aren't enough vacation days available to book this vacation.",
+          "saved": 1
+        },
+        {
+          "gapMs": 82,
+          "a": "accepted",
+          "b": "refused: There aren't enough vacation days available to book this vacation.",
+          "saved": 1
+        },
+        {
+          "gapMs": 45.9,
+          "a": "accepted",
+          "b": "refused: There aren't enough vacation days available to book this vacation.",
+          "saved": 1
+        },
+        {
+          "gapMs": 57.5,
+          "a": "accepted",
+          "b": "refused: There aren't enough vacation days available to book this vacation.",
+          "saved": 1
+        },
+        {
+          "gapMs": 21.8,
+          "a": "accepted",
+          "b": "accepted",
+          "saved": 2
+        },
+        {
+          "gapMs": 63.8,
+          "a": "accepted",
+          "b": "refused: There aren't enough vacation days available to book this vacation.",
+          "saved": 1
+        },
+        {
+          "gapMs": 51,
+          "a": "accepted",
+          "b": "accepted",
+          "saved": 2
+        },
+        {
+          "gapMs": 55,
+          "a": "accepted",
+          "b": "refused: There aren't enough vacation days available to book this vacation.",
+          "saved": 1
+        },
+        {
+          "gapMs": 65.3,
+          "a": "accepted",
+          "b": "refused: There aren't enough vacation days available to book this vacation.",
+          "saved": 1
+        },
+        {
+          "gapMs": 56.8,
+          "a": "accepted",
+          "b": "refused: There aren't enough vacation days available to book this vacation.",
+          "saved": 1
+        },
+        {
+          "gapMs": 66.4,
+          "a": "accepted",
+          "b": "refused: There aren't enough vacation days available to book this vacation.",
+          "saved": 1
+        },
+        {
+          "gapMs": 52.9,
+          "a": "accepted",
+          "b": "refused: There aren't enough vacation days available to book this vacation.",
+          "saved": 1
+        },
+        {
+          "gapMs": 23.3,
+          "a": "accepted",
+          "b": "accepted",
+          "saved": 2
+        },
+        {
+          "gapMs": 46.9,
+          "a": "accepted",
+          "b": "refused: There aren't enough vacation days available to book this vacation.",
+          "saved": 1
+        },
+        {
+          "gapMs": 35.1,
+          "a": "accepted",
+          "b": "refused: There aren't enough vacation days available to book this vacation.",
+          "saved": 1
+        },
+        {
+          "gapMs": 40.7,
+          "a": "accepted",
+          "b": "refused: There aren't enough vacation days available to book this vacation.",
+          "saved": 1
+        },
+        {
+          "gapMs": 52.5,
+          "a": "accepted",
+          "b": "refused: There aren't enough vacation days available to book this vacation.",
+          "saved": 1
+        }
+      ]
+    },
+    {
+      "name": "two browsers, second click 100 ms later",
+      "delay": 100,
+      "trials": 20,
+      "bothAccepted": 0,
+      "oneRefused": 20,
+      "unexpected": 0,
+      "rows": [
+        {
+          "gapMs": 102.9,
+          "a": "accepted",
+          "b": "refused: There aren't enough vacation days available to book this vacation.",
+          "saved": 1
+        },
+        {
+          "gapMs": 95.7,
+          "a": "accepted",
+          "b": "refused: There aren't enough vacation days available to book this vacation.",
+          "saved": 1
+        },
+        {
+          "gapMs": 92.3,
+          "a": "accepted",
+          "b": "refused: There aren't enough vacation days available to book this vacation.",
+          "saved": 1
+        },
+        {
+          "gapMs": 95.4,
+          "a": "accepted",
+          "b": "refused: There aren't enough vacation days available to book this vacation.",
+          "saved": 1
+        },
+        {
+          "gapMs": 89,
+          "a": "accepted",
+          "b": "refused: There aren't enough vacation days available to book this vacation.",
+          "saved": 1
+        },
+        {
+          "gapMs": 58.9,
+          "a": "accepted",
+          "b": "refused: There aren't enough vacation days available to book this vacation.",
+          "saved": 1
+        },
+        {
+          "gapMs": 82.2,
+          "a": "accepted",
+          "b": "refused: There aren't enough vacation days available to book this vacation.",
+          "saved": 1
+        },
+        {
+          "gapMs": 104.1,
+          "a": "accepted",
+          "b": "refused: There aren't enough vacation days available to book this vacation.",
+          "saved": 1
+        },
+        {
+          "gapMs": 103.3,
+          "a": "accepted",
+          "b": "refused: There aren't enough vacation days available to book this vacation.",
+          "saved": 1
+        },
+        {
+          "gapMs": 102.4,
+          "a": "accepted",
+          "b": "refused: There aren't enough vacation days available to book this vacation.",
+          "saved": 1
+        },
+        {
+          "gapMs": 103,
+          "a": "accepted",
+          "b": "refused: There aren't enough vacation days available to book this vacation.",
+          "saved": 1
+        },
+        {
+          "gapMs": 100.6,
+          "a": "accepted",
+          "b": "refused: There aren't enough vacation days available to book this vacation.",
+          "saved": 1
+        },
+        {
+          "gapMs": 71.2,
+          "a": "accepted",
+          "b": "refused: There aren't enough vacation days available to book this vacation.",
+          "saved": 1
+        },
+        {
+          "gapMs": 110.2,
+          "a": "accepted",
+          "b": "refused: There aren't enough vacation days available to book this vacation.",
+          "saved": 1
+        },
+        {
+          "gapMs": 110.9,
+          "a": "accepted",
+          "b": "refused: There aren't enough vacation days available to book this vacation.",
+          "saved": 1
+        },
+        {
+          "gapMs": 99.7,
+          "a": "accepted",
+          "b": "refused: There aren't enough vacation days available to book this vacation.",
+          "saved": 1
+        },
+        {
+          "gapMs": 103.9,
+          "a": "accepted",
+          "b": "refused: There aren't enough vacation days available to book this vacation.",
+          "saved": 1
+        },
+        {
+          "gapMs": 61.5,
+          "a": "accepted",
+          "b": "refused: There aren't enough vacation days available to book this vacation.",
+          "saved": 1
+        },
+        {
+          "gapMs": 107.8,
+          "a": "accepted",
+          "b": "refused: There aren't enough vacation days available to book this vacation.",
+          "saved": 1
+        },
+        {
+          "gapMs": 60,
+          "a": "accepted",
+          "b": "refused: There aren't enough vacation days available to book this vacation.",
+          "saved": 1
+        }
+      ]
+    },
+    {
+      "name": "two browsers, second click 200 ms later",
+      "delay": 200,
+      "trials": 20,
+      "bothAccepted": 0,
+      "oneRefused": 20,
+      "unexpected": 0,
+      "rows": [
+        {
+          "gapMs": 186.1,
+          "a": "accepted",
+          "b": "refused: There aren't enough vacation days available to book this vacation.",
+          "saved": 1
+        },
+        {
+          "gapMs": 161.4,
+          "a": "accepted",
+          "b": "refused: There aren't enough vacation days available to book this vacation.",
+          "saved": 1
+        },
+        {
+          "gapMs": 209.5,
+          "a": "accepted",
+          "b": "refused: There aren't enough vacation days available to book this vacation.",
+          "saved": 1
+        },
+        {
+          "gapMs": 185.4,
+          "a": "accepted",
+          "b": "refused: There aren't enough vacation days available to book this vacation.",
+          "saved": 1
+        },
+        {
+          "gapMs": 173.7,
+          "a": "accepted",
+          "b": "refused: There aren't enough vacation days available to book this vacation.",
+          "saved": 1
+        },
+        {
+          "gapMs": 157.7,
+          "a": "accepted",
+          "b": "refused: There aren't enough vacation days available to book this vacation.",
+          "saved": 1
+        },
+        {
+          "gapMs": 188.3,
+          "a": "accepted",
+          "b": "refused: There aren't enough vacation days available to book this vacation.",
+          "saved": 1
+        },
+        {
+          "gapMs": 199.3,
+          "a": "accepted",
+          "b": "refused: There aren't enough vacation days available to book this vacation.",
+          "saved": 1
+        },
+        {
+          "gapMs": 220.4,
+          "a": "accepted",
+          "b": "refused: There aren't enough vacation days available to book this vacation.",
+          "saved": 1
+        },
+        {
+          "gapMs": 181.4,
+          "a": "accepted",
+          "b": "refused: There aren't enough vacation days available to book this vacation.",
+          "saved": 1
+        },
+        {
+          "gapMs": 148.4,
+          "a": "accepted",
+          "b": "refused: There aren't enough vacation days available to book this vacation.",
+          "saved": 1
+        },
+        {
+          "gapMs": 200.4,
+          "a": "accepted",
+          "b": "refused: There aren't enough vacation days available to book this vacation.",
+          "saved": 1
+        },
+        {
+          "gapMs": 193.2,
+          "a": "accepted",
+          "b": "refused: There aren't enough vacation days available to book this vacation.",
+          "saved": 1
+        },
+        {
+          "gapMs": 194.8,
+          "a": "accepted",
+          "b": "refused: There aren't enough vacation days available to book this vacation.",
+          "saved": 1
+        },
+        {
+          "gapMs": 198.9,
+          "a": "accepted",
+          "b": "refused: There aren't enough vacation days available to book this vacation.",
+          "saved": 1
+        },
+        {
+          "gapMs": 167.1,
+          "a": "accepted",
+          "b": "refused: There aren't enough vacation days available to book this vacation.",
+          "saved": 1
+        },
+        {
+          "gapMs": 220.8,
+          "a": "accepted",
+          "b": "refused: There aren't enough vacation days available to book this vacation.",
+          "saved": 1
+        },
+        {
+          "gapMs": 248.3,
+          "a": "accepted",
+          "b": "refused: There aren't enough vacation days available to book this vacation.",
+          "saved": 1
+        },
+        {
+          "gapMs": 204.1,
+          "a": "accepted",
+          "b": "refused: There aren't enough vacation days available to book this vacation.",
+          "saved": 1
+        },
+        {
+          "gapMs": 191.2,
+          "a": "accepted",
+          "b": "refused: There aren't enough vacation days available to book this vacation.",
+          "saved": 1
+        }
+      ]
+    }
+  ],
+  "sequential": {
+    "first": "accepted",
+    "second": "refused: There aren't enough vacation days available to book this vacation.",
+    "saved": [
+      {
+        "id": "1",
+        "start_date": "2027-02-01",
+        "end_date": "2027-02-09",
+        "status": "WAITING"
+      }
+    ]
+  },
+  "screenshot": "two browsers, clicked together, trial 1",
+  "example": [
+    {
+      "id": "3",
+      "start_date": "2027-02-01",
+      "end_date": "2027-02-09",
+      "status": "WAITING"
+    },
+    {
+      "id": "2",
+      "start_date": "2027-02-15",
+      "end_date": "2027-02-23",
+      "status": "WAITING"
+    }
+  ]
+}

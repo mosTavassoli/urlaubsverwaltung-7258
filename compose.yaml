@@ -1,0 +1,82 @@
+# The released Urlaubsverwaltung image, unmodified, with a real login server and PostgreSQL.
+# All containers share one network namespace, so "localhost" means the same thing everywhere
+# and nothing is published on your computer.
+name: uv-e2e
+
+services:
+  postgres:
+    image: postgres:19.0
+    environment:
+      POSTGRES_DB: urlaubsverwaltung
+      POSTGRES_USER: urlaubsverwaltung
+      POSTGRES_PASSWORD: urlaubsverwaltung
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -d $${POSTGRES_DB} -U $${POSTGRES_USER} -h localhost"]
+      interval: 3s
+      timeout: 2s
+      retries: 40
+
+  mailpit:
+    image: axllent/mailpit:v1.35.1
+    network_mode: "service:postgres"
+
+  keycloak:
+    image: quay.io/keycloak/keycloak:26.8.4-0
+    command: ["start-dev", "--import-realm"]
+    network_mode: "service:postgres"
+    environment:
+      KC_BOOTSTRAP_ADMIN_USERNAME: admin
+      KC_BOOTSTRAP_ADMIN_PASSWORD: admin
+      KC_HTTP_PORT: 8090
+      KC_HOSTNAME: localhost
+      KC_HOSTNAME_STRICT: "false"
+      KC_HEALTH_ENABLED: "true"
+      KC_CACHE: local
+    volumes:
+      - ./keycloak:/opt/keycloak/data/import:ro
+    healthcheck:
+      test: ["CMD-SHELL", "exec 3<>/dev/tcp/localhost/8090 && printf 'GET /realms/urlaubsverwaltung HTTP/1.0\\r\\nHost: localhost:8090\\r\\n\\r\\n' >&3 && head -1 <&3 | grep -q 200"]
+      interval: 5s
+      timeout: 5s
+      retries: 60
+
+  app:
+    image: urlaubsverwaltung/urlaubsverwaltung:6.30.0@sha256:ea167e04fed2c8adc4499d732a52add00ace6db5462fb0acee981fe15863fcbb
+    network_mode: "service:postgres"
+    environment:
+      SERVER_PORT: 8080
+      SPRING_DATASOURCE_URL: jdbc:postgresql://localhost:5432/urlaubsverwaltung
+      SPRING_DATASOURCE_USERNAME: urlaubsverwaltung
+      SPRING_DATASOURCE_PASSWORD: urlaubsverwaltung
+      UV_MAIL_FROM: urlaubsverwaltung@example.org
+      UV_MAIL_REPLYTO: urlaubsverwaltung@example.org
+      UV_MAIL_APPLICATIONURL: http://localhost:8080
+      SPRING_MAIL_HOST: localhost
+      SPRING_MAIL_PORT: 1025
+      UV_CALENDAR_ORGANIZER: organizer@example.org
+      SPRING_SECURITY_OAUTH2_CLIENT_REGISTRATION_DEFAULT_CLIENT-ID: urlaubsverwaltung
+      SPRING_SECURITY_OAUTH2_CLIENT_REGISTRATION_DEFAULT_CLIENT-SECRET: urlaubsverwaltung-secret
+      SPRING_SECURITY_OAUTH2_CLIENT_REGISTRATION_DEFAULT_CLIENT-NAME: urlaubsverwaltung
+      SPRING_SECURITY_OAUTH2_CLIENT_REGISTRATION_DEFAULT_PROVIDER: default
+      SPRING_SECURITY_OAUTH2_CLIENT_REGISTRATION_DEFAULT_SCOPE: openid,profile,email,roles
+      SPRING_SECURITY_OAUTH2_CLIENT_REGISTRATION_DEFAULT_AUTHORIZATION-GRANT-TYPE: authorization_code
+      SPRING_SECURITY_OAUTH2_CLIENT_REGISTRATION_DEFAULT_REDIRECT-URI: http://localhost:8080/login/oauth2/code/{registrationId}
+      SPRING_SECURITY_OAUTH2_CLIENT_PROVIDER_DEFAULT_ISSUER-URI: http://localhost:8090/realms/urlaubsverwaltung
+      SPRING_SECURITY_OAUTH2_RESOURCESERVER_JWT_ISSUER-URI: http://localhost:8090/realms/urlaubsverwaltung
+    depends_on:
+      postgres:
+        condition: service_healthy
+      keycloak:
+        condition: service_healthy
+      mailpit:
+        condition: service_started
+
+  runner:
+    build: ./runner
+    network_mode: "service:postgres"
+    profiles: ["test"]
+    volumes:
+      - ./results:/results
+    depends_on:
+      app:
+        condition: service_started
